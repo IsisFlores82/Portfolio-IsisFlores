@@ -1,0 +1,162 @@
+.contenedor {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+
+.imagen-circular {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.derecha {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.parrafos h2 {
+  margin-bottom: 5px;
+  font-size: larger;
+}
+
+.parrafos .title {
+  margin-bottom: 5px;
+  font-size: x-large;
+  text-align: left;
+}
+
+.botones {
+  display: flex;
+  gap: 10px;
+}
+
+.botones button {
+  display: flex;
+  gap: 10px;
+  background-color: lightgray;
+  border-radius: 15px;
+  margin: 5px;
+  border: none;
+  transition: background-color 0.1s ease-in-out;
+  cursor: pointer;
+}
+
+.botones button:hover {
+  background-color:lightpink;
+}
+
+
+
+
+.botones button {
+  padding: 8px 16px;
+  font-size: 16px;
+}
+
+.imagenes-inferiores {
+  display: flex;
+  gap: 10px;
+}
+
+.imagenes-inferiores img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  transition: transform 0.2s ease-in-out;
+
+}
+
+.imagenes-inferiores img:hover {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  transform: scale(1.1); /* Scale up by 10% */
+}
+
+section {
+  padding-top: 4vh;
+  height: 96vh;
+  margin: 0 10rem;
+  box-sizing: border-box;
+  min-height: fit-content;
+
+}
+
+.section-container {
+  display: flex;
+}
+
+.article-container {
+  display: flex;
+  text-align: initial;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 2.5rem;
+  justify-content: space-around;
+}
+
+.article-container img{
+  width: 5rem;
+  height: 5rem;
+}
+
+.experience-details-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.about-containers {
+  gap: 2rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+}
+
+.details-container {
+  padding: 1rem;
+  flex: 1;
+  background: white;
+  border-radius: 2rem;
+  border: rgb(53, 53, 53) 0.1rem solid;
+  border-color: rgb(163, 163, 163);
+  text-align: center;
+}
+
+.experience-sub-title {
+  color: rgb(85, 85, 85);
+  font-weight: 600;
+  font-size: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 3rem;
+  text-align: center;
+}
+
+
+
+.cursor-pointer{
+  /* Initial state */
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2); /* Horizontal offset, Vertical offset, Blur radius, Color */
+  transition: box-shadow 0.3s ease-in-out; /* Smooth transition for box-shadow */
+}
+
+.cursor-pointer:hover {
+  /* Hover state */
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.4); /* Larger, darker shadow on hover */
+}
+
+
+.oswald-uniquifier {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}

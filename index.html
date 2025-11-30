@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+  <link rel="stylesheet" href="style.css">
+  <title>Dev Isis Flores</title>
+  <script src="imagenes.js"></script>
+  <script src="Tabs.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Yusei+Magic&display=swap"
+    rel="stylesheet">
+</head>
+
+<body class="bg-gray-300">
+  <header>
+    <nav class="relative bg-gray-800">
+      <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+        <div class="relative flex h-16 items-center justify-between">
+          <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+            <!-- Mobile menu button-->
+            <button type="button" command="--toggle" commandfor="mobile-menu"
+              class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
+              <span class="absolute -inset-0.5"></span>
+              <span class="sr-only">Open main menu</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon"
+                aria-hidden="true" class="size-6 in-aria-expanded:hidden">
+                <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon"
+                aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
+                <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+          <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
+            <div class="flex shrink-0 items-center">
+
+              <!-- Profile dropdown -->
+              <el-dropdown class="relative ml-3">
+                <button
+                  class="relative flex rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">
+                  <span class="absolute -inset-1.5"></span>
+                  <span class="sr-only"></span>
+                  <p class="text-center text-xl text-white oswald-uniquifier"> Isis Flores</p>
+
+                </button>
+
+              </el-dropdown>
+            </div>
+            <div class="hidden sm:ml-6 sm:block">
+              <div class="flex space-x-4">
+                <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+
+                <a href="#Proyectos"
+                  class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Proyectos</a>
+                <a href="#Conocimientos"
+                  class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Conocimientos</a>
+              </div>
+            </div>
+          </div>
+          <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+
+          </div>
+        </div>
+      </div>
+
+      <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+        <div class="space-y-1 px-2 pt-2 pb-3">
+          <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+          <a href="#Proyectos"
+            class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Proyectos</a>
+          <a href="#Conocimientos"
+            class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Conocimientos</a>
+        </div>
+      </el-disclosure>
+    </nav>
+
+    <div class="contenedor p-5 bg-gray-400">
+      <div class="izquierda">
+        <img src="Logos/Isis.jpg" alt="Imagen circular" class="imagen-circular">
+      </div>
+      <div class="derecha">
+        <div class="parrafos">
+          <h1 class="title oswald-uniquifier"><b>Isis Flores Montes</b></h1>
+
+          <h2><b><i class="uil uil-envelope"></i> isis.floresmontes@gmail.com</b></h2>
+          <h2 class="">Desarrollador software | GameDev</h2>
+          <h2 class="">Especializado en web y Unreal Engine</h2>
+
+
+        </div>
+        <div class="botones">
+          <button>Descargar CV</button>
+        </div>
+        <div class="imagenes-inferiores">
+          <a href="https://www.linkedin.com/in/isis-esmeralda-flores-montes-6247a520a/" target="_blank"> <img
+              src="https://blog.waalaxy.com/wp-content/uploads/2021/01/3-1.png" alt="Imagen 1"> </a>
+          <a href="https://github.com/IsisFlores82" target="_blank"> <img
+              src="https://cdn.pixabay.com/photo/2022/01/30/13/33/github-6980894_960_720.png" alt="Imagen 1"> </a>
+
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="contenedor p-15 flex flex-wrap">
+
+    <div class="bg-neutral-primary-soft block h-65 max-w-120 p-6 border border-default rounded-base shadow-xs">
+      <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+        width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+        <path fill-rule="evenodd"
+          d="M4 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Zm10 5a1 1 0 0 1 1-1h3a1 1 0 1 1 0 2h-3a1 1 0 0 1-1-1Zm0 3a1 1 0 0 1 1-1h3a1 1 0 1 1 0 2h-3a1 1 0 0 1-1-1Zm0 3a1 1 0 0 1 1-1h3a1 1 0 1 1 0 2h-3a1 1 0 0 1-1-1Zm-8-5a3 3 0 1 1 6 0 3 3 0 0 1-6 0Zm1.942 4a3 3 0 0 0-2.847 2.051l-.044.133-.004.012c-.042.126-.055.167-.042.195.006.013.02.023.038.039.032.025.08.064.146.155A1 1 0 0 0 6 17h6a1 1 0 0 0 .811-.415.713.713 0 0 1 .146-.155c.019-.016.031-.026.038-.04.014-.027 0-.068-.042-.194l-.004-.012-.044-.133A3 3 0 0 0 10.059 14H7.942Z"
+          clip-rule="evenodd" />
+      </svg>
+
+      <a href="#">
+        <h5 class="mb-2 text-2xl font-semibold tracking-tight text-heading oswald-uniquifier">¡Sobre mi!</h5>
+      </a>
+      <p class="mb-3 text-body">Apasionada por el desarrollo de experiencias significativas y memorables, buscando
+        siempre la manera de llevarlas acabo con herramientas de vanguardia y de la mejor calidad.
+      </p>
+    </div>
+
+    <div class="bg-neutral-primary-soft block  h-65 max-w-120 p-6 border border-default rounded-base shadow-xs">
+      <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+        width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+        <path fill-rule="evenodd"
+          d="M4 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Zm16 7H4v7h16v-7ZM5 8a1 1 0 0 1 1-1h.01a1 1 0 0 1 0 2H6a1 1 0 0 1-1-1Zm4-1a1 1 0 0 0 0 2h.01a1 1 0 0 0 0-2H9Zm2 1a1 1 0 0 1 1-1h.01a1 1 0 1 1 0 2H12a1 1 0 0 1-1-1Z"
+          clip-rule="evenodd" />
+      </svg>
+
+
+      <a href="#">
+        <h5 class="mb-2 text-2xl font-semibold tracking-tight text-heading oswald-uniquifier">Desarrollo web</h5>
+      </a>
+      <p class="mb-3 text-body">Entusiasta del desarrollo web, donde he trabajado tanto el desarrollo frontend y
+        backend.
+        <br>
+        He utilizando diversas tecnologias, como React, Node.js, Python y PHP.
+        <br>
+        Asi como una estricta implementación de API's para crear entornos web eficientes y que den soluciones reales.
+      </p>
+    </div>
+
+    <div class="bg-neutral-primary-soft block h-65 max-w-120 p-6 border border-default rounded-base shadow-xs">
+      <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+        width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+        <path fill-rule="evenodd" d="M8.6 5.2A1 1 0 0 0 7 6v12a1 1 0 0 0 1.6.8l8-6a1 1 0 0 0 0-1.6l-8-6Z"
+          clip-rule="evenodd" />
+      </svg>
+
+      <h5 class="mb-2 text-2xl font-semibold tracking-tight text-heading oswald-uniquifier">Desarrollo de videojuegos
+      </h5>
+      <p class="mb-3 text-body">Aficionado por el desarrollo de videojuegos, con dos años de experiencia desarrollando
+        en Unreal Engine.
+        <br>
+        He desarrollando escenarios optimizados, juegos singleplayer, así como publicado un juego multijugador LAN en
+        itch.io.
+      </p>
+    </div>
+  </div>
+
+
+  <!-- TABS. -->
+  <div class="justify-center p-5 gap-15 bg-gray-800">
+    <h1 id="Proyectos" class="title oswald-uniquifier font-semibold text-white">Proyectos</h1>
+
+
+    <div class="flex justify-center p-5 gap-15 bg-gray-800 botones">
+
+      <br>
+      <button class="tab-btn px-4 py-2 rounded bg-gray-300 font-semibold" data-tab="web">
+        Proyectos Web
+      </button>
+
+      <button class="tab-btn px-4 py-2 rounded bg-gray-300 font-semibold" data-tab="gamedev">
+        Proyectos Videojuegos
+      </button>
+    </div>
+
+    <!-- CONTENEDOR GENERAL -->
+    <div class="flex flex-wrap justify-center bg-gray-800">
+      <!-- SECCIÓN WEB -->
+      <div class="tab-content w-full flex flex-wrap justify-center gap-4" data-tab-content="web">
+        <!-- Aquí pegas las CARDS de proyectos web -->
+        <div class="max-w-sm rounded overflow-hidden shadow-lg bg-gray-400 m-7 w-full cursor-pointer" data-carousel>
+          <!-- CARRUSEL HOVER-->
+          <div class="relative">
+            <div class="overflow-hidden h-56">
+              <!-- images -->
+              <img class="w-full h-56 object-cover block" src="DishDash/Dish Dash 6.PNG" alt="DishDash 1"
+                data-carousel-item>
+              <img class="w-full h-56 object-cover hidden" src="DishDash/Dish Dash 2.PNG" alt="DishDash 2"
+                data-carousel-item>
+              <img class="w-full h-56 object-cover hidden" src="DishDash/Dish Dash 3.PNG" alt="DishDash 3"
+                data-carousel-item>
+              <img class="w-full h-56 object-cover hidden" src="DishDash/Dish Dash 4.PNG" alt="DishDash 4"
+                data-carousel-item>
+              <img class="w-full h-56 object-cover hidden" src="DishDash/Dish Dash 1.PNG" alt="DishDash 5"
+                data-carousel-item>
+            </div>
+          </div>
+
+          <!-- textoo -->
+          <p class="text-gray-700 text-base p-4">
+            <b>DishDash</b> es un pequeño videojuego multijugador en 3D hecho con Three.js y Socket.IO, donde los
+            jugadores deben completar ordenes en un restaurante. Para dos jugadores, modo cooperativo y competitivo.
+
+          </p>
+
+          <div class="px-6 pt-4 pb-2">
+            <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
+              Three.js
+            </span>
+            <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
+              Socket.IO
+            </span>
+            <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
+              Node.js + Express
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECCIÓN GAMEDEV -->
+      <div class="tab-content w-full flex flex-wrap justify-center gap-4 hidden" data-tab-content="gamedev">
+        <!-- Aquí pegas las CARDS de GameDev -->
+        <div class="max-w-sm rounded overflow-hidden shadow-lg bg-gray-400 m-7 w-full cursor-pointer" data-carousel>
+          <!-- CARRUSEL HOVER -->
+          <div class="relative">
+            <div class="overflow-hidden h-56">
+              <!-- images -->
+              <img class="w-full h-56 object-cover block" src="Logos/AntDefender.png" alt="Ant Defender 1"
+                data-carousel-item>
+              <img class="w-full h-56 object-cover hidden" src="Logos/ant defender 3.PNG" alt="Ant Defender 2"
+                data-carousel-item>
+              <img class="w-full h-56 object-cover hidden" src="Logos/ant defender 2.PNG" alt="Ant Defender 3"
+                data-carousel-item>
+              <img class="w-full h-56 object-cover hidden" src="Logos/ant defender 4.png" alt="Ant Defender 4"
+                data-carousel-item>
+            </div>
+          </div>
+
+          <!-- textoo -->
+          <p class="text-gray-700 text-base p-4">
+            <b>Ant Defender</b> es un juego multijugador LAN donde tomas el papel de una hormiga quien debe de defender
+            a
+            su reina hormiga.
+            <br>
+            <span class="inline-flex items-center gap-1 mt-1">
+              <i class="uil uil-link-alt"></i>
+              <a href="https://dadog-studio.itch.io/ant-defender" class="font-bold hover:underline">
+                Ant Defender!
+              </a>
+            </span>
+          </p>
+
+          <div class="px-6 pt-4 pb-2">
+            <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
+              Unreal Engine
+            </span>
+            <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
+              Replicación
+            </span>
+            <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
+              Programación con nodos
+            </span>
+          </div>
+        </div>
+
+
+      </div>
+
+    </div>
+  </div>
+
+  <section id="experience">
+    <h1 id="Conocimientos" class="title oswald-uniquifier">Conocimientos</h1>
+    <div class="contenedor flex gap-4 p-4">
+
+      <!-- CARD -->
+      <div class="flex items-center w-64 shadow-sm rounded-lg bg-gray-400 p-3">
+        <img src="Logos/LogoHtml.png" alt="HTML" class="w-12 h-12 rounded-md object-cover" />
+        <!-- Texto -->
+        <div class="ml-3 flex-1">
+          <h3 class="font-semibold text-black">HTML</h3>
+          <p class="text-sm text-gray-600">Avanzado</p>
+        </div>
+      </div>
+
+      <div class="flex items-center w-64 shadow-sm rounded-lg bg-gray-400 p-3">
+        <!-- Icono con imagen -->
+        <img src="Logos/LogoCSS.png" alt="CSS" class="w-12 h-12 rounded-md object-cover" />
+        <!-- Texto -->
+        <div class="ml-3 flex-1">
+          <h3 class="font-semibold text-black">CSS</h3>
+          <p class="text-sm text-gray-600">Intermedio</p>
+        </div>
+      </div>
+
+      <div class="flex items-center w-64 shadow-sm rounded-lg bg-gray-400 p-3">
+        <!-- Icono con imagen -->
+        <img src="Logos/LogoUE.png" alt="Unreal Engine" class="w-12 h-12 rounded-md object-cover" />
+        <!-- Texto -->
+        <div class="ml-3 flex-1">
+          <h3 class="font-semibold text-black">Unreal Engine</h3>
+          <p class="text-sm text-gray-600">Avanzado</p>
+        </div>
+      </div>
+
+      <div class="flex items-center w-64 shadow-sm rounded-lg bg-gray-400 p-3">
+        <!-- Icono  -->
+        <img src="Logos/LogoSQL.png" alt="SQL" class="w-12 h-12 rounded-md object-cover" />
+        <!-- Texto -->
+        <div class="ml-3 flex-1">
+          <h3 class="font-semibold text-black">SQL</h3>
+          <p class="text-sm text-gray-600">Avanzado</p>
+        </div>
+      </div>
+
+      <div class="flex items-center w-64 shadow-sm rounded-lg bg-gray-400 p-3">
+        <!-- Icono  -->
+        <img src="Logos/LogoJS2.png" alt="JavaScript" class="w-12 h-12 rounded-md object-cover" />
+        <!-- Texto -->
+        <div class="ml-3 flex-1">
+          <h3 class="font-semibold text-black">JavaScrip</h3>
+          <p class="text-sm text-gray-600">Intermedio</p>
+        </div>
+      </div>
+
+      <div class="flex items-center w-64 shadow-sm rounded-lg bg-gray-400 p-3">
+        <!-- Icono -->
+        <img src="Logos/ReactLogo.png" alt="React" class="w-12 h-12 rounded-md object-cover" />
+        <div class="ml-3 flex-1">
+          <h3 class="font-semibold text-black">React</h3>
+          <p class="text-sm text-gray-600">Intermedio</p>
+        </div>
+      </div>
+
+      <div class="flex items-center w-64 shadow-sm rounded-lg bg-gray-400 p-3">
+
+        <!-- Icono con imagen -->
+        <img src="Logos/LogoNode.png" alt="Node.js" class="w-12 h-12 rounded-md object-cover" />
+        <!-- Texto -->
+        <div class="ml-3 flex-1">
+          <h3 class="font-semibold text-black">Node.js</h3>
+          <p class="text-sm text-gray-600">Intermedio</p>
+        </div>
+      </div>
+
+      <div class="flex items-center w-64 shadow-sm rounded-lg bg-gray-400 p-3">
+        <!-- Icono con imagen -->
+        <img src="Logos/LogoPython.png" alt="Python" class="w-12 h-12 rounded-md object-cover" />
+        <div class="ml-3 flex-1">
+          <h3 class="font-semibold text-black">Phyton</h3>
+          <p class="text-sm text-gray-600">Basico</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-300 py-8 mt-10">
+    <div class="max-w-4xl mx-auto px-4">
+
+      <!-- Nombre -->
+      <h2 class="text-center text-xl font-semibold text-white mb-4">
+        Isis Flores
+      </h2>
+
+      <!-- Datos -->
+      <div class="flex flex-col items-center gap-2">
+
+        <p class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-gray-400">Email</span>
+          <a href="mailto:tu-correo@example.com" class="hover:text-white">
+            isis.floresmontes@gmail.com
+          </a>
+        </p>
+
+        <p class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-gray-400">WhatsApp</span>
+          <a href="wa.link/82j67j" class="hover:text-white">
+            +52 123 456 7890
+          </a>
+        </p>
+
+        <p class="flex items-center gap-2">
+          <a href="https://www.linkedin.com/in/isis-esmeralda-flores-montes-6247a520a/" target="_blank"
+            class="hover:text-white">
+            LinkedIn
+          </a>
+        </p>
+
+      </div>
+
+      <!-- Línea inferior -->
+      <div class="text-center text-gray-500 text-sm mt-6">
+        © 2025 Todos los derechos reservados.
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+
+</html>
